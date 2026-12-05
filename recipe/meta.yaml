@@ -1,14 +1,14 @@
 {% set python_min = "3.12" %}
 {% set name = "ribasim-api" %}
-{% set version = "2026.1.2" %}
+{% set version = "2026.2.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/ribasim_api-{{ version }}.tar.gz
-  sha256: 88826d28acedd71d879d3c1894e742258eafd2a78622209718f2db50671f6431
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ribasim_api-{{ version }}.tar.gz
+  sha256: 613205988f373a5ab5019ede5446908d37ec9152a7e6e764bdbb6f5fb2e88bed
 
 build:
   noarch: python
